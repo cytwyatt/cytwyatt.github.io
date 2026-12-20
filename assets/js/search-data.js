@@ -213,6 +213,11 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/phantom-blade-zero/";
+            },},{id: "books-the-legend-of-zelda-ocarina-of-time-塞尔达传说-时之笛-重制版",
+          title: 'The Legend of Zelda: Ocarina of Time / 塞尔达传说：时之笛 重制版',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/ocarina-of-time/";
             },},{id: "news-i-opened-my-personal-website-sparkles-smile",
           title: 'I opened my personal website! :sparkles: :smile:',
           description: "",
